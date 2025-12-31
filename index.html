@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback App - Your Name</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <div id="feedback-form" class="form-container">
+            <div class="header">
+                <h1>Help us improve! 🎯</h1>
+                <p>We'd love your feedback</p>
+            </div>
+            
+            <form id="feedbackForm">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                
+                <div class="rating-section">
+                    <label>How satisfied are you?</label>
+                    <div class="emojis" id="emojis">
+                        <span data-rating="1">😡</span>
+                        <span data-rating="2">😕</span>
+                        <span data-rating="3">😐</span>
+                        <span data-rating="4">😊</span>
+                        <span data-rating="5">😍</span>
+                    </div>
+                    <small id="rating-text">Select your rating</small>
+                </div>
+                
+                <textarea id="message" placeholder="Tell us more..." rows="5" required></textarea>
+                <button type="submit">Submit Feedback 🚀</button>
+            </form>
+        </div>
+
+        <div id="thank-you" class="thank-you hidden">
+            <div class="checkmark">✅</div>
+            <h1>Thank You!</h1>
+            <p>Your feedback has been submitted successfully</p>
+            <button id="new-feedback">Give More Feedback</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
